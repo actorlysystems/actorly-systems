@@ -58,7 +58,7 @@ export function buildHomePage() {
   ]
     .map(
       ([num, title, desc]) => `
-      <div class="process-step" data-reveal>
+      <div class="timeline-step" data-reveal>
         <span class="process-step__index">${num}</span>
         <h3 class="h4" style="margin-bottom: 0.45rem;">${title}</h3>
         <p style="font-size: var(--text-sm); color: var(--color-ink-secondary); margin: 0;">${desc}</p>
@@ -98,20 +98,36 @@ export function buildHomePage() {
                 <rect x="0" y="0" width="460" height="320" rx="14" fill="#F8F8F5"/>
                 <circle cx="230" cy="160" r="112" fill="none" stroke="rgba(32,35,33,0.09)" stroke-width="1"/>
                 <circle class="hero-orbit" cx="230" cy="160" r="72" fill="none" stroke="#5B8F88" stroke-width="1.5" stroke-dasharray="5 6"/>
-                <rect x="44" y="46" width="132" height="58" rx="10" fill="#FFFFFF" stroke="rgba(32,35,33,0.12)"/>
-                <circle cx="66" cy="75" r="6" fill="#5B8F88"/>
-                <text x="82" y="79" fill="#202321" font-family="Inter, sans-serif" font-size="12" font-weight="600">Web &amp; Commerce</text>
-                <rect x="284" y="46" width="132" height="58" rx="10" fill="#FFFFFF" stroke="rgba(32,35,33,0.12)"/>
-                <circle cx="306" cy="75" r="6" fill="#202321"/>
-                <text x="322" y="79" fill="#202321" font-family="Inter, sans-serif" font-size="12" font-weight="600">Cloud &amp; APIs</text>
-                <rect x="44" y="216" width="132" height="58" rx="10" fill="#FFFFFF" stroke="rgba(32,35,33,0.12)"/>
-                <circle cx="66" cy="245" r="6" fill="#202321"/>
-                <text x="82" y="249" fill="#202321" font-family="Inter, sans-serif" font-size="12" font-weight="600">Automation</text>
-                <rect x="284" y="216" width="132" height="58" rx="10" fill="#171B1A"/>
-                <circle cx="306" cy="245" r="6" fill="#5B8F88"/>
-                <text x="322" y="249" fill="#F8F8F5" font-family="Inter, sans-serif" font-size="12" font-weight="600">Applied AI</text>
-                <rect x="174" y="132" width="112" height="56" rx="12" fill="#FFFFFF" stroke="#5B8F88" stroke-width="1.5"/>
-                <text x="195" y="165" fill="#202321" font-family="Manrope, sans-serif" font-size="13" font-weight="700">Core System</text>
+                <g stroke="#5B8F88" stroke-width="1.25" opacity="0.72">
+                  <line class="hero-connector" x1="176" y1="104" x2="202" y2="132"/>
+                  <line class="hero-connector" x1="284" y1="104" x2="258" y2="132"/>
+                  <line class="hero-connector" x1="176" y1="216" x2="202" y2="188"/>
+                  <line class="hero-connector" x1="284" y1="216" x2="258" y2="188"/>
+                </g>
+                <g class="hero-node">
+                  <rect x="38" y="46" width="144" height="58" rx="10" fill="#FFFFFF" stroke="rgba(32,35,33,0.12)"/>
+                  <circle cx="58" cy="75" r="5" fill="#5B8F88"/>
+                  <text x="72" y="79" fill="#202321" font-family="Inter, sans-serif" font-size="12" font-weight="600">Web &amp; Commerce</text>
+                </g>
+                <g class="hero-node">
+                  <rect x="278" y="46" width="144" height="58" rx="10" fill="#FFFFFF" stroke="rgba(32,35,33,0.12)"/>
+                  <circle cx="298" cy="75" r="5" fill="#202321"/>
+                  <text x="312" y="79" fill="#202321" font-family="Inter, sans-serif" font-size="12" font-weight="600">Cloud &amp; APIs</text>
+                </g>
+                <g class="hero-node">
+                  <rect x="38" y="216" width="144" height="58" rx="10" fill="#FFFFFF" stroke="rgba(32,35,33,0.12)"/>
+                  <circle cx="58" cy="245" r="5" fill="#202321"/>
+                  <text x="72" y="249" fill="#202321" font-family="Inter, sans-serif" font-size="12" font-weight="600">Automation</text>
+                </g>
+                <g class="hero-node">
+                  <rect x="278" y="216" width="144" height="58" rx="10" fill="#171B1A"/>
+                  <circle cx="298" cy="245" r="5" fill="#5B8F88"/>
+                  <text x="312" y="249" fill="#F8F8F5" font-family="Inter, sans-serif" font-size="12" font-weight="600">Applied AI</text>
+                </g>
+                <g class="hero-node">
+                  <rect x="170" y="132" width="120" height="56" rx="12" fill="#FFFFFF" stroke="#5B8F88" stroke-width="1.5"/>
+                  <text x="230" y="165" text-anchor="middle" fill="#202321" font-family="Manrope, sans-serif" font-size="13" font-weight="700">Core System</text>
+                </g>
               </svg>
             </div>
           </div>
@@ -263,13 +279,21 @@ export function buildHomePage() {
     <!-- Section 7: Our Approach -->
     <section class="section section--light">
       <div class="container">
-        <div style="max-width: 620px; margin-bottom: 3rem;" data-reveal>
-          <span class="eyebrow" style="margin-bottom: 0.85rem;">Our Approach</span>
-          <h2 class="h2">Seven disciplined steps from discovery to long-term care.</h2>
-        </div>
+        <div class="split split--top">
+          <div class="sticky-col" data-reveal>
+            <span class="eyebrow" style="margin-bottom: 0.85rem;">Our Approach</span>
+            <h2 class="h2" style="margin-bottom: 1rem;">Seven disciplined steps from discovery to long-term care.</h2>
+            <p class="lead" style="max-width: 40ch;">
+              Every engagement follows a transparent engineering cadence—so scope, design, testing, and post-launch support stay predictable.
+            </p>
+          </div>
 
-        <div class="process-steps">
-          ${approachSteps}
+          <div class="timeline">
+            <div class="timeline__track" aria-hidden="true">
+              <div class="timeline__fill"></div>
+            </div>
+            ${approachSteps}
+          </div>
         </div>
       </div>
     </section>

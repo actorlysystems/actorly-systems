@@ -39,20 +39,56 @@ export function initAnimations() {
     if (heroEls.length) {
       gsap.fromTo(
         heroEls,
-        { opacity: 0, y: 18 },
+        { opacity: 0, y: 20 },
         {
           opacity: 1,
           y: 0,
-          duration: 0.72,
-          stagger: 0.08,
+          duration: 0.75,
+          stagger: 0.09,
           ease: 'power3.out',
           clearProps: 'transform'
         }
       );
     }
 
+    // Hero SVG nodes entrance
+    const heroNodes = document.querySelectorAll('.hero-node');
+    if (heroNodes.length) {
+      gsap.fromTo(
+        heroNodes,
+        { opacity: 0, scale: 0.94, transformOrigin: 'center center' },
+        {
+          opacity: 1,
+          scale: 1,
+          duration: 0.6,
+          delay: 0.25,
+          stagger: 0.08,
+          ease: 'power2.out',
+          clearProps: 'transform'
+        }
+      );
+    }
+
+    // Vertical timeline scroll-scrub fill
+    const timelineFill = document.querySelector('.timeline__fill');
+    const timeline = document.querySelector('.timeline');
+    if (timelineFill && timeline) {
+      gsap.to(timelineFill, {
+        scaleY: 1,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: timeline,
+          start: 'top 75%',
+          end: 'bottom 70%',
+          scrub: 0.3
+        }
+      });
+    }
+
     // Staggered grid & list groups
-    const staggerContainers = document.querySelectorAll('.grid-2, .grid-3, .process-steps, .editorial-list');
+    const staggerContainers = document.querySelectorAll(
+      '.grid-2, .grid-3, .process-steps, .editorial-list, .timeline'
+    );
     const handled = new Set();
 
     staggerContainers.forEach((container) => {
@@ -64,7 +100,7 @@ export function initAnimations() {
         opacity: 1,
         y: 0,
         duration: 0.65,
-        stagger: 0.07,
+        stagger: 0.08,
         ease: 'power3.out',
         clearProps: 'transform',
         scrollTrigger: {
@@ -99,9 +135,9 @@ export function initAnimations() {
       document.querySelectorAll('[data-parallax]').forEach((el) => {
         gsap.fromTo(
           el,
-          { y: -12 },
+          { y: -14 },
           {
-            y: 16,
+            y: 18,
             ease: 'none',
             scrollTrigger: {
               trigger: el,

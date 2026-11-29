@@ -1,5 +1,5 @@
 /**
- * Actorly Systems — Portfolio Category Filtering
+ * Actorly Systems — Portfolio Category Filtering with Smooth Transitions
  */
 export function initPortfolioFilters() {
   const filterBar = document.querySelector('[data-portfolio-filters]');
@@ -20,7 +20,12 @@ export function initPortfolioFilters() {
       cards.forEach((card) => {
         const category = card.dataset.category || '';
         const show = target === 'all' || category.split(',').includes(target);
+        card.classList.remove('is-filtering-in');
         card.hidden = !show;
+        if (show) {
+          void card.offsetWidth;
+          card.classList.add('is-filtering-in');
+        }
       });
     });
   });
