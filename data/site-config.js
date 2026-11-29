@@ -28,7 +28,7 @@ export const SITE_CONFIG = {
     logoLight: 'assets/logos/actorly-logo-dark-background.png',
     logoDark: 'assets/logos/actorly-logo-light-background.png',
     favicon: 'assets/logos/favicon-32.png',
-    ogImage: 'assets/images/og-share.svg'
+    ogImage: 'assets/logos/actorly-logo-light-background.png'
   },
 
   // External Static Form Endpoint (routes submissions to actorlysystems@gmail.com)

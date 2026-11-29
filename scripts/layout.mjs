@@ -17,6 +17,9 @@ export function renderHead({ title, description, canonicalPath, depth = 0, jsonL
     name: 'Actorly Systems',
     url: DOMAIN,
     logo: `${DOMAIN}/assets/logos/actorly-logo-transparent.png`,
+    email: 'actorlysystems@gmail.com',
+    telephone: '+91 9699688530',
+    sameAs: ['https://www.instagram.com/actorlysystems/'],
     description:
       'Where Technology Meets Intelligence. We build smart software, AI agents, and scalable web apps. Ready to upgrade? Let’s talk.'
   };
@@ -42,13 +45,13 @@ export function renderHead({ title, description, canonicalPath, depth = 0, jsonL
   <meta property="og:title" content="${title}">
   <meta property="og:description" content="${description}">
   <meta property="og:url" content="${canonicalUrl}">
-  <meta property="og:image" content="${DOMAIN}/assets/images/og-share.svg">
+  <meta property="og:image" content="${DOMAIN}/assets/logos/actorly-logo-light-background.png">
 
   <!-- X / Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${title}">
   <meta name="twitter:description" content="${description}">
-  <meta name="twitter:image" content="${DOMAIN}/assets/images/og-share.svg">
+  <meta name="twitter:image" content="${DOMAIN}/assets/logos/actorly-logo-light-background.png">
 
   <link rel="icon" type="image/x-icon" href="${p}favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="${p}assets/logos/favicon-32.png">

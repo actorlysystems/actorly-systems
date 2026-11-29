@@ -81,12 +81,14 @@ for (const project of PROJECTS) {
 }
 
 // Sitemap.xml
+const today = new Date().toISOString().slice(0, 10);
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${routesForSitemap
   .map(
     (route) => `  <url>
     <loc>${DOMAIN}${route}</loc>
+    <lastmod>${today}</lastmod>
     <changefreq>monthly</changefreq>
   </url>`
   )

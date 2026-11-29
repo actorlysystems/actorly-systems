@@ -260,6 +260,15 @@ export function buildServicePage(service) {
           { '@type': 'ListItem', position: 2, name: 'Services', item: `${DOMAIN}/services/` },
           { '@type': 'ListItem', position: 3, name: service.title, item: `${DOMAIN}/services/${service.slug}/` }
         ]
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: service.faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a }
+        }))
       }
     ]
   });
