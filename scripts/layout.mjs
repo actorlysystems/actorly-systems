@@ -18,7 +18,7 @@ export function renderHead({ title, description, canonicalPath, depth = 0, jsonL
     url: DOMAIN,
     logo: `${DOMAIN}/assets/logos/actorly-logo-transparent.png`,
     description:
-      'Actorly Systems is a hybrid technology company providing digital development, e-commerce, AI integrations, business automation, custom software, and digital infrastructure.'
+      'Where Technology Meets Intelligence. We build smart software, AI agents, and scalable web apps. Ready to upgrade? Let’s talk.'
   };
 
   const schemas = [orgSchema, ...jsonLd]
@@ -199,8 +199,8 @@ export function renderFooter({ depth = 0 }) {
           <a class="brand-link" href="${p}" aria-label="Actorly Systems Home" style="margin-bottom: 1rem; display: inline-flex;">
             <img class="brand-logo" src="${p}assets/logos/actorly-logo-dark-background.png" alt="Actorly Systems" width="160" height="40" style="height: 38px; width: auto;">
           </a>
-          <p style="font-size: var(--text-sm); color: var(--color-dark-ink-secondary); max-width: 30ch; margin-bottom: 1.25rem;">
-            Digital foundations. Practical intelligence. A complete technology partner helping businesses build, improve, and manage their digital capabilities.
+          <p style="font-size: var(--text-sm); color: var(--color-dark-ink-secondary); max-width: 32ch; margin-bottom: 1.25rem;">
+            Where Technology Meets Intelligence. We build smart software, AI agents, and scalable web apps. Ready to upgrade? Let’s talk.
           </p>
           <a class="btn btn--dark-primary btn--sm" href="${p}contact/">Let's Talk</a>
         </div>

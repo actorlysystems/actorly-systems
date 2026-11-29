@@ -6,7 +6,8 @@
  */
 export const SITE_CONFIG = {
   companyName: 'Actorly Systems',
-  tagline: 'Digital foundations. Practical intelligence.',
+  tagline: 'Where Technology Meets Intelligence.',
+  summary: 'Where Technology Meets Intelligence. We build smart software, AI agents, and scalable web apps. Ready to upgrade? Let’s talk.',
   domain: 'https://actorlysystems.space',
   copyrightYear: 2026,
 

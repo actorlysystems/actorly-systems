@@ -4,9 +4,9 @@ import { PROJECTS } from '../../data/projects.js';
 
 export function buildHomePage() {
   const head = renderHead({
-    title: 'Actorly Systems — Digital Foundations & Practical Intelligence',
+    title: 'Actorly Systems — Where Technology Meets Intelligence',
     description:
-      'Actorly Systems is a hybrid technology company helping businesses build, improve, and manage digital experiences, AI integrations, custom software, and business automation.',
+      'Where Technology Meets Intelligence. We build smart software, AI agents, and scalable web apps. Ready to upgrade? Let’s talk.',
     canonicalPath: '/',
     depth: 0,
     jsonLd: [
@@ -76,10 +76,10 @@ export function buildHomePage() {
       <div class="container">
         <div class="split">
           <div>
-            <span class="eyebrow" data-hero-stagger style="margin-bottom: 1.25rem;">Actorly Systems</span>
+            <span class="eyebrow" data-hero-stagger style="margin-bottom: 1.25rem;">Where Technology Meets Intelligence</span>
             <h1 class="display-title" data-hero-stagger style="margin-bottom: 1.35rem;">Technology that moves your business forward.</h1>
             <p class="lead" data-hero-stagger style="max-width: 52ch; margin-bottom: 2rem;">
-              From digital experiences and intelligent AI solutions to custom software and business automation, we build technology that helps businesses evolve.
+              We build smart software, AI agents, and scalable web apps—helping businesses evolve with practical engineering and automation. Ready to upgrade? Let’s talk.
             </p>
             <div class="btn-group" data-hero-stagger>
               <a class="btn btn--primary btn-magnetic" href="./contact/">Start a Project <i data-lucide="arrow-right" aria-hidden="true"></i></a>
