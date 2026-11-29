@@ -1,5 +1,5 @@
 /**
- * Actorly Systems — Controlled Animations (GSAP + Reduced Motion)
+ * Actorly Systems — Controlled Animations (GSAP + ScrollTrigger + Reduced Motion)
  */
 export function initAnimations() {
   const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -12,12 +12,74 @@ export function initAnimations() {
 
   document.documentElement.classList.add('js-enhanced');
 
-  if (window.gsap && window.ScrollTrigger) {
-    window.gsap.registerPlugin(window.ScrollTrigger);
+  // Top hairline scroll progress bar
+  const progressBar = document.createElement('div');
+  progressBar.className = 'scroll-progress';
+  progressBar.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(progressBar);
 
+  if (window.gsap && window.ScrollTrigger) {
+    const { gsap, ScrollTrigger } = window;
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Scroll progress bar
+    gsap.to(progressBar, {
+      scaleX: 1,
+      ease: 'none',
+      scrollTrigger: {
+        trigger: document.documentElement,
+        start: 'top top',
+        end: 'bottom bottom',
+        scrub: 0.15
+      }
+    });
+
+    // Hero immediate stagger (above-the-fold)
+    const heroEls = document.querySelectorAll('[data-hero-stagger]');
+    if (heroEls.length) {
+      gsap.fromTo(
+        heroEls,
+        { opacity: 0, y: 18 },
+        {
+          opacity: 1,
+          y: 0,
+          duration: 0.72,
+          stagger: 0.08,
+          ease: 'power3.out',
+          clearProps: 'transform'
+        }
+      );
+    }
+
+    // Staggered grid & list groups
+    const staggerContainers = document.querySelectorAll('.grid-2, .grid-3, .process-steps, .editorial-list');
+    const handled = new Set();
+
+    staggerContainers.forEach((container) => {
+      const items = [...container.querySelectorAll(':scope > [data-reveal]')];
+      if (!items.length) return;
+      items.forEach((item) => handled.add(item));
+
+      gsap.to(items, {
+        opacity: 1,
+        y: 0,
+        duration: 0.65,
+        stagger: 0.07,
+        ease: 'power3.out',
+        clearProps: 'transform',
+        scrollTrigger: {
+          trigger: container,
+          start: 'top 86%',
+          once: true
+        }
+      });
+    });
+
+    // Remaining standalone [data-reveal] elements
     reveals.forEach((el) => {
+      if (handled.has(el)) return;
       const delay = Number(el.dataset.delay || 0);
-      window.gsap.to(el, {
+      gsap.to(el, {
         opacity: 1,
         y: 0,
         duration: 0.7,
@@ -31,6 +93,26 @@ export function initAnimations() {
         }
       });
     });
+
+    // Subtle desktop parallax on visual containers
+    if (window.matchMedia('(min-width: 900px)').matches) {
+      document.querySelectorAll('[data-parallax]').forEach((el) => {
+        gsap.fromTo(
+          el,
+          { y: -12 },
+          {
+            y: 16,
+            ease: 'none',
+            scrollTrigger: {
+              trigger: el,
+              start: 'top bottom',
+              end: 'bottom top',
+              scrub: 0.6
+            }
+          }
+        );
+      });
+    }
   } else if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(
       (entries) => {
