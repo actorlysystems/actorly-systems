@@ -1,0 +1,82 @@
+/* ==========================================================================
+   Actorly Systems — Responsive Layout Refinements
+   ========================================================================== */
+
+@media (min-width: 640px) {
+  .grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-grid--2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .process-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+@media (min-width: 900px) {
+  .split {
+    grid-template-columns: 1.05fr 0.95fr;
+  }
+
+  .split--even {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .split--sidebar {
+    grid-template-columns: 0.36fr 0.64fr;
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .editorial-row {
+    grid-template-columns: 64px 0.38fr 0.62fr;
+    gap: 2rem;
+  }
+
+  .process-steps {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .desktop-nav {
+    display: flex;
+  }
+
+  .header-cta {
+    display: inline-flex;
+  }
+
+  .mobile-menu-btn {
+    display: none;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.5fr 1fr 1.1fr 1.1fr 1.1fr;
+  }
+}
+
+@media (min-width: 1440px) {
+  :root {
+    --container-max: 1320px;
+  }
+}

@@ -1,0 +1,84 @@
+/* ==========================================================================
+   Actorly Systems — Design System Tokens
+   ========================================================================== */
+
+:root {
+  /* Brand Palette (80% Light / 20% Dark) */
+  --color-warm-white: #F8F8F5;
+  --color-soft-grey: #ECEEEB;
+  --color-pure-white: #FFFFFF;
+  --color-graphite: #202321;
+  --color-charcoal: #171B1A;
+  --color-teal: #5B8F88;
+
+  /* Derived Accessible Tones (Strict palette derivatives only) */
+  --color-teal-dark: #3F6B65;      /* WCAG AA compliant text/button hover on light */
+  --color-teal-light: #7AA9A3;     /* Subtle highlight on dark surfaces */
+  --color-teal-tint: rgba(91, 143, 136, 0.10);
+  --color-teal-border: rgba(91, 143, 136, 0.28);
+
+  --color-ink-primary: #202321;
+  --color-ink-secondary: rgba(32, 35, 33, 0.72);
+  --color-ink-muted: rgba(32, 35, 33, 0.54);
+  --color-border-subtle: rgba(32, 35, 33, 0.10);
+  --color-border-strong: rgba(32, 35, 33, 0.18);
+
+  /* Dark Surface Tokens */
+  --color-dark-surface: #171B1A;
+  --color-dark-elevated: #1F2422;
+  --color-dark-ink: #F8F8F5;
+  --color-dark-ink-secondary: rgba(248, 248, 245, 0.74);
+  --color-dark-ink-muted: rgba(248, 248, 245, 0.52);
+  --color-dark-border: rgba(248, 248, 245, 0.12);
+
+  /* Typography */
+  --font-heading: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Fluid Type Scale */
+  --text-display: clamp(2.5rem, 5vw + 1rem, 4.5rem);
+  --text-h1: clamp(2.125rem, 3.6vw + 0.75rem, 3.5rem);
+  --text-h2: clamp(1.625rem, 2.4vw + 0.5rem, 2.5rem);
+  --text-h3: clamp(1.25rem, 1.4vw + 0.4rem, 1.625rem);
+  --text-h4: clamp(1.0625rem, 0.6vw + 0.75rem, 1.25rem);
+  --text-lead: clamp(1.0625rem, 0.8vw + 0.75rem, 1.3125rem);
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  /* Layout & Spacing */
+  --container-max: 1240px;
+  --container-narrow: 860px;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --section-py: clamp(4.5rem, 8vw, 7.5rem);
+  --section-py-sm: clamp(3rem, 5vw, 4.5rem);
+  --nav-height: 72px;
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(23, 27, 26, 0.04);
+  --shadow-sm: 0 4px 16px rgba(23, 27, 26, 0.05);
+  --shadow-md: 0 12px 32px rgba(23, 27, 26, 0.07);
+  --shadow-lg: 0 24px 56px rgba(23, 27, 26, 0.10);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 280ms;
+  --duration-slow: 480ms;
+
+  /* Z-Index */
+  --z-base: 1;
+  --z-sticky: 40;
+  --z-dropdown: 60;
+  --z-drawer: 80;
+  --z-skip: 100;
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#F8F8F5"/>
+  <rect x="64" y="64" width="1072" height="502" rx="24" fill="#FFFFFF" stroke="rgba(32,35,33,0.1)"/>
+  <circle cx="960" cy="240" r="180" fill="#ECEEEB"/>
+  <circle cx="960" cy="240" r="110" fill="none" stroke="#5B8F88" stroke-width="2" stroke-dasharray="6 8"/>
+  <circle cx="960" cy="240" r="36" fill="#5B8F88" opacity="0.18"/>
+  <rect x="120" y="130" width="44" height="44" rx="10" fill="#171B1A"/>
+  <path d="M142 141L152 162H147.2L145.3 157.8H138.7L136.8 162H132L142 141ZM140.2 154.3H143.8L142 150.1L140.2 154.3Z" fill="#F8F8F5"/>
+  <circle cx="154" cy="140" r="4" fill="#5B8F88"/>
+  <text x="120" y="265" font-family="Manrope, Inter, sans-serif" font-size="56" font-weight="700" fill="#202321" letter-spacing="-0.03em">Actorly Systems</text>
+  <text x="120" y="330" font-family="Inter, sans-serif" font-size="28" fill="#202321" opacity="0.72">Digital foundations. Practical intelligence.</text>
+  <text x="120" y="455" font-family="Inter, sans-serif" font-size="20" fill="#3F6B65" font-weight="600">actorlysystems.space</text>
+</svg>

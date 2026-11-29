@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 36" width="220" height="36" role="img" aria-label="Actorly Systems light logo placeholder">
+  <rect x="2" y="4" width="28" height="28" rx="7" fill="#F8F8F5"/>
+  <path d="M16 10L23 25H19.4L17.9 21.5H14.1L12.6 25H9L16 10ZM14.9 18.8H17.1L16 15.9L14.9 18.8Z" fill="#171B1A"/>
+  <circle cx="24" cy="10" r="3" fill="#5B8F88"/>
+  <text x="40" y="24" font-family="Manrope, Inter, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.02em" fill="#F8F8F5">Actorly Systems</text>
+</svg>
